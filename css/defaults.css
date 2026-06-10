@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background: linear-gradient(90deg, #eaeaea, #fff, #fff, #fff, #eaeaea);
+}
+
+.nav-logo {
+    width: 50px;
+}
+
+nav {
+    background: #fff;
+}
+
+.nav-active {
+    color: mediumpurple;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: mediumpurple;
+    cursor: pointer;
+}
+
+.text-medium-purple {
+    color: mediumpurple;
+}
+
+.btn-medium-purple {
+    color: #fff;
+    background: mediumpurple;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+    padding: .7rem 2rem;
+    transition: all .15s;
+}
+
+.btn-medium-purple:hover {
+    opacity: .9;
+}
+
+.badge-medium-purple {
+    color: #fff;
+    background: mediumpurple;
+    border-radius: 1rem;
+    width: fit-content;
+    padding: 5px 10px;
+    font-size: .8rem;
+}
+
+footer {
+    background: #231a32;
+}

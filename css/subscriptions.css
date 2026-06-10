@@ -1,0 +1,27 @@
+.hero-wrapper {
+    background: linear-gradient(15deg, mediumpurple, cornflowerblue);
+    margin-top: 81px;
+}
+
+.subscription-card {
+    cursor: pointer;
+    transition: all .15s;
+    transform-origin: bottom;
+}
+
+.subscription-card:hover {
+    transform: translateY(-5px);
+}
+
+#most-picked-subscription {
+    transform: scale(1.1);
+}
+
+#most-picked-subscription-inner {
+    border: 3px solid mediumpurple;
+    box-shadow: 0 0 40px rgba(147, 112, 219, 0.45);
+}
+
+#comparison-table-wrapper {
+    background: #ececec;
+}

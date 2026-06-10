@@ -1,0 +1,23 @@
+.hero-wrapper {
+    background: linear-gradient(15deg, mediumpurple, cornflowerblue);
+    margin-top: 81px;
+}
+
+.featured-phone-box {
+    background: #eae7ff;
+    padding: 100px;
+}
+
+@keyframes spinning-phone {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+#random-spinning-phone {
+    animation: spinning-phone .5s linear infinite;
+}

@@ -1,0 +1,21 @@
+.main-wrapper {
+    margin-top: 81px;
+}
+
+body {
+    background: #fff;
+}
+
+main {
+    padding-bottom: 100px;
+}
+
+#payment-total {
+    width: 35%;
+}
+
+.product-image {
+    width: 75px;
+    aspect-ratio: 1 / 1;
+    background: #eae7ff;
+}

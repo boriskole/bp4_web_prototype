@@ -1,0 +1,59 @@
+.hero-wrapper {
+    background: linear-gradient(45deg, mediumpurple, cornflowerblue);
+    margin-top: 81px;
+
+    .hero-image {
+        max-width: 40% !important;
+    }
+
+    .hero-button, .hero-button-outline {
+        width: fit-content;
+        background: #fff;
+        outline: none;
+        border: none;
+        cursor: pointer;
+        padding: 12px 24px;
+        border-radius: 14px;
+        text-decoration: none;
+        color: #000;
+    }
+
+    .hero-button-outline {
+        background: transparent;
+        border: 2px solid #fff;
+        color: #fff;
+    }
+}
+
+#featured-phones,
+#featured-subscriptions {
+    scroll-margin-top: 100px;
+}
+
+.featured-phone-box {
+    background: #eae7ff;
+    padding: 100px;
+}
+
+#featured-subscriptions {
+    background: #ececec;
+}
+
+.subscription-card {
+    cursor: pointer;
+    transition: all .15s;
+    transform-origin: bottom;
+}
+
+.subscription-card:hover {
+    transform: translateY(-5px);
+}
+
+#most-picked-subscription {
+    transform: scale(1.1);
+}
+
+#most-picked-subscription-inner {
+    border: 3px solid mediumpurple;
+    box-shadow: 0 0 40px rgba(147, 112, 219, 0.45);
+}

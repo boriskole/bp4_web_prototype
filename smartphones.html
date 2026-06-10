@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="nl">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>TellYourPhone ﹘ Onze telefoons</title>
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="icon" type="image/x-icon" href="media/branding/logo_purple.png">
+        <link rel="stylesheet" href="css/defaults.css">
+        <link rel="stylesheet" href="css/smartphones.css">
+
+    </head>
+
+    <body>
+
+        <header>
+
+            <nav class="navbar d-flex justify-content-center fixed-top shadow-sm">
+                <div class="w-75 px-5 py-2 d-flex align-items-center justify-content-between">
+                    <a href="index.html" class="navbar-brand d-flex align-items-center">
+                        <img src="media/branding/logo_purple.png" alt="TellYourPhone Logo" class="nav-logo me-3">
+                        TellYourPhone
+                    </a>
+
+                    <div class="d-flex align-items-center justify-content-end gap-4">
+                        <a href="index.html" class="text-decoration-none nav-link">Home</a>
+                        <a href="smartphones.html" class="text-decoration-none nav-link nav-active">Onze telefoons</a>
+                        <a href="subscriptions.html" class="text-decoration-none nav-link">Onze abonnementen</a>
+                        <a href="contact.html" class="text-decoration-none nav-link">Contact</a>
+                        <a href="shopping_cart.html" class="text-decoration-none nav-link ms-5">
+                            <i class="bi bi-cart me-2 fs-5"></i>
+                            <span class="bg-danger rounded-4 text-white px-2 py-1">
+                                2
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+        </header>
+
+        <main>
+
+            <!-- Heading: -->
+            <section class="hero-wrapper py-5 d-flex justify-content-center">
+                <div class="w-75 d-flex flex-column justify-content-center px-5">
+                    <h1 class="fw-bold text-white">Onze telefoons</h1>
+                    <p class="text-white-50 m-0">Vind de telefoon die perfect bij jou past.</p>
+                </div>
+            </section>
+
+            <!-- Filters: -->
+            <section class="py-4 border-bottom">
+                <div class="container">
+                    <div class="row gap-3 gap-lg-0">
+                        <div class="col-lg-3 col-12 d-flex flex-column justify-content-center">
+                            <label for="searchbar" class="mb-2">Zoeken</label>
+                            <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-search"></i>
+                            </span>
+                                <input type="text" id="searchbar" class="form-control" placeholder="Zoeken naar telefoon...">
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-12 d-flex flex-column justify-content-center">
+                            <label for="brand-phone" class="mb-2">Merken</label>
+                            <select class="form-select" id="brand-phone">
+                                <option selected>Alle merken</option>
+                                <option>Apple</option>
+                                <option>Google</option>
+                                <option>Samsung</option>
+                                <option>OnePlus</option>
+                                <option>Xiaomi</option>
+                                <option>Nothing</option>
+                                <option>Sony</option>
+                                <option>Motorola</option>
+                                <option>Oppo</option>
+                            </select>
+                        </div>
+                        <div class="col-lg-3 col-12 d-flex flex-column justify-content-center">
+                            <label for="storage-phone" class="mb-2">Opslag</label>
+                            <select class="form-select" id="storage-phone">
+                                <option selected>Alle</option>
+                                <option>32GB</option>
+                                <option>64GB</option>
+                                <option>128GB</option>
+                                <option>256GB</option>
+                                <option>512GB</option>
+                                <option>1TB</option>
+                            </select>
+                        </div>
+                        <div class="col-lg-3 col-12 d-flex flex-column justify-content-center">
+                            <label for="price-phone" class="mb-3">Max prijs: &euro; <span id="price-label">999,00</span></label>
+                            <input type="range" class="form-range" id="price-phone" min="599" max="999" step=".01">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Smartphone overview: -->
+            <section class="my-5 container">
+                <div class="row mt-4">
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Apple</p>
+                                <p class="fw-bold fs-4">iPhone 17</p>
+
+                                <p class="text-black-50">De nieuwste iPhone met krachtige prestaties, verbeterde camera's en een helder OLED-scherm.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 899,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Google</p>
+                                <p class="fw-bold fs-4">Pixel 8</p>
+
+                                <p class="text-black-50">Bekend om zijn slimme AI-functies en uitstekende camera voor foto's onder alle omstandigheden.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 749,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Samsung</p>
+                                <p class="fw-bold fs-4">Galaxy S26 Ultra</p>
+
+                                <p class="text-black-50">Premium smartphone met geavanceerde zoomcamera, groot scherm en lange batterijduur.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 949,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">OnePlus</p>
+                                <p class="fw-bold fs-4">OnePlus 13</p>
+
+                                <p class="text-black-50">Razendsnelle prestaties en ultrasnel opladen voor dagelijks intensief gebruik.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 799,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Xiaomi</p>
+                                <p class="fw-bold fs-4">Xiaomi 15 Pro</p>
+
+                                <p class="text-black-50">Sterke prijs-kwaliteitverhouding met hoogwaardige camera's en snelle hardware.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 699,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                <p id="random-spinning-phone" class="mb-0">
+                                    📱
+                                </p>
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Nothing</p>
+                                <p class="fw-bold fs-4">Phone (3)</p>
+
+                                <p class="text-black-50">Deze telefoon draait rond. Idk vond het gewoon grappig</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 649,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Sony</p>
+                                <p class="fw-bold fs-4">Xperia 1 VI</p>
+
+                                <p class="text-black-50">Ideaal voor fotografie en media dankzij het 4K-scherm en professionele camera-opties.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 999,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Motorola</p>
+                                <p class="fw-bold fs-4">Edge 60 Pro</p>
+
+                                <p class="text-black-50">Elegant ontwerp met krachtige specificaties en een uitstekende accuduur.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 599,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-12 mb-4">
+                        <div class="rounded-4 border">
+                            <div class="rounded-4 rounded-bottom-0 text-center featured-phone-box fs-1 mb-3">
+                                📱
+                            </div>
+
+                            <div class="p-3">
+                                <p class="text-black-50 text-uppercase m-0">Oppo</p>
+                                <p class="fw-bold fs-4">Find X8 Pro</p>
+
+                                <p class="text-black-50">Luxe smartphone met indrukwekkende camera's en supersnel opladen.</p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <p class="fw-bold fs-5">&euro; 849,00</p>
+
+                                    <a href="smartphone_overview.html" class="text-decoration-none btn btn-primary">
+                                        Bekijken
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+        </main>
+
+        <footer class="pt-5 pb-5">
+            <div class="d-flex justify-content-center align-items-center">
+                <div class="col-lg-3 col-12 text-white-50 d-flex flex-column">
+                    <p class="fw-bold fs-6 text-uppercase mb-2">Navigatie</p>
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="smartphones.html" class="nav-link">Onze telefoons</a>
+                    <a href="subscriptions.html" class="nav-link">Onze abonnementen</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="col-lg-3 col-12 text-center">
+                    <img src="media/branding/logo_white.png" alt="Footer logo van TellYourPhone" class="img-fluid w-25">
+                </div>
+                <div class="col-lg-3 col-12 text-white-50 text-end">
+                    TellYourPhone
+                    <br><br>
+                    DezeStraatBestaatNiet 123
+                    <br>1234 AB Nederland
+                    <br><br>
+                    +31 6 12345678
+                </div>
+            </div>
+
+            <p class="text-white-50 text-center mt-5">&copy; 2026 - Dit is een demo project voor school gemaakt door Boris Kole</p>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+        <script>
+            const rangeInput = document.getElementById('price-phone');
+            const rangeOutput = document.getElementById('price-label');
+
+            rangeOutput.textContent = rangeInput.value;
+
+            rangeInput.addEventListener('input', () => {
+                rangeOutput.textContent = rangeInput.value;
+            });
+        </script>
+
+    </body>
+
+</html>
